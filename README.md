@@ -67,8 +67,7 @@ Start a **new game** for the full experience: some changes depend on your progre
 - Built on [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (MIT license, included).
 - Fan-made mod, not affiliated with Steel Wool Studios or Scott Cawthon. Problems: post on our
   [Discord](https://discord.gg/yqKUMMkWhr) or open an [issue](https://github.com/Snokay/SuperStar-Mod-FNAFSOTM/issues).
-- AI is used for this project; it is vibe coding, but every piece of code is reviewed by a human to make sure
-  everything is in order.
+- AI: this project is developed with AI assistance; I review and verify the code. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 
 ---
 
@@ -135,5 +134,4 @@ Commence une **nouvelle partie** pour profiter de tout : certains changements d�
 - Construit avec [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (licence MIT, inclus).
 - Mod de fan, non affilié à Steel Wool Studios ni à Scott Cawthon. Problèmes : écris sur notre
   [Discord](https://discord.gg/yqKUMMkWhr) ou ouvre une [issue](https://github.com/Snokay/SuperStar-Mod-FNAFSOTM/issues).
-- L'IA est utilisée pour ce projet ; c'est du vibe coding, mais chaque code est examiné par un humain pour vérifier
-  que tout est en ordre.
+- IA : ce projet est développé avec l'aide d'une IA ; je relis et vérifie le code. Voir [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
