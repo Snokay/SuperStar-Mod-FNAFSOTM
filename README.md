@@ -65,6 +65,10 @@ Start a **new game** for the full experience: some changes depend on your progre
 - Mod by **Snokayy**.
 - Idea from the **Superstar Mode** for FNaF: Security Breach by **blanana** (blanana_m).
 - Built on [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (MIT license, included).
+- Fan-made mod, not affiliated with Steel Wool Studios or Scott Cawthon. Problems: post on our
+  [Discord](https://discord.gg/yqKUMMkWhr) or open an [issue](https://github.com/Snokay/SuperStar-Mod-FNAFSOTM/issues).
+- AI is used for this project; it is vibe coding, but every piece of code is reviewed by a human to make sure
+  everything is in order.
 
 ---
 
@@ -129,3 +133,7 @@ Commence une **nouvelle partie** pour profiter de tout : certains changements d�
 - Mod de **Snokayy**.
 - Idée tirée du **Superstar Mode** de FNaF : Security Breach, par **blanana** (blanana_m).
 - Construit avec [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (licence MIT, inclus).
+- Mod de fan, non affilié à Steel Wool Studios ni à Scott Cawthon. Problèmes : écris sur notre
+  [Discord](https://discord.gg/yqKUMMkWhr) ou ouvre une [issue](https://github.com/Snokay/SuperStar-Mod-FNAFSOTM/issues).
+- L'IA est utilisée pour ce projet ; c'est du vibe coding, mais chaque code est examiné par un humain pour vérifier
+  que tout est en ordre.
