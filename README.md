@@ -19,7 +19,7 @@ the mod on.
   have their own tuning.
 - **Levels**: most lockers and hiding spots removed, mouse traps and gifts moved to risky spots (some in other
   areas), Data Diver upgrade stations hidden behind security doors, harder vent puzzle, a harder White Tiger.
-- **Doubles**: the Inventor's House has two Mimics instead of one.
+- **Doubles**: the Inventor's House has two Mimics instead of one, and the Nightlight Maze has two Moons.
 - **Custom voices and posters** here and there (keep your eyes open).
 - **Keyboard layout**: a "Keyboard layout" line in Options > Controls (QWERTY / AZERTY / QWERTZ).
 - **The star**: the logo on the title screen shows an empty star. Finish the game with SuperStar on and it
@@ -86,7 +86,7 @@ l'écran titre quand tu finis le jeu avec le mod.
 - **Niveaux** : la plupart des casiers et cachettes retirés, bacs de souris et cadeaux déplacés à des endroits
   risqués (parfois dans une autre zone), stations d'amélioration du Data Diver cachées derrière des portes de
   sécurité, puzzle des conduits plus dur, Tigre Blanc plus dur.
-- **Doubles** : la maison de l'inventeur a deux Mimics au lieu d'un.
+- **Doubles** : la maison de l'inventeur a deux Mimics au lieu d'un, et le labyrinthe des veilleuses deux Lunes.
 - **Voix et affiches personnalisées** un peu partout (ouvre l'œil).
 - **Disposition du clavier** : une ligne « Disposition du clavier » dans Options > Contrôles (QWERTY / AZERTY /
   QWERTZ).
